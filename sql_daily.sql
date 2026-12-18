@@ -1,0 +1,13 @@
+create database avengers_3;
+use avengers_3;
+create table avengers_3(id INT,name VARCHAR(20),age INT,dept VARCHAR(20),marks INT);
+insert into avengers_3 values(1,"A",13,"IT",89),(2,"B",19,"ECE",96),(3,"C",15,"CSE",45); 
+select *from avengers_3 where marks !=92; 
+select name from avengers_3 where age=18 and dept="IT"; 
+select name from avengers_3 where name like'%a'; 
+select *from avengers_3 where marks between 75 and 90; 
+select *from avengers_3 where dept in ("IT","CSE","ECE"); 
+select name,dept,case when marks<50 then "Fail" else "Pass" end as result from avengers_3;
+select *from avengers_3 where name like "%a"; 
+insert into avengers_3 values(1,"Raj",13,"IT",56),(2,"Arun",23,"CSE",78),(3,"Shalu",56,"CSE",13);
+select name,dept,case when marks<=90 then "Grade A" when marks<=80 then "Grade B" end as result from avengers_3;
